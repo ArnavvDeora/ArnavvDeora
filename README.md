@@ -19,8 +19,18 @@
 💻  Software Engineer passionate about AI, full-stack dev & civic tech
 🤖  Building GenAI products that solve real-world problems
 🇮🇳  Based in India | Always building something new
-🏆  Hackathon competitor | HackSecureX International 2026
+🏆  2x International Hackathon Winner | National Finalist at IIT Gandhinagar
 ```
+
+---
+
+## 🏆 Achievements
+
+| 🥇 | Achievement | Details |
+|----|-------------|---------|
+| 🥈 | **1st Runner Up — HackSecureX International Hackathon 2026** | Prize: $500 · Organised with UPF, University of South Florida, University of Piraeus & SUNY Polytechnic · Team: Tech Titans |
+| 🏅 | **Innovation Award — Cyber AI Hackathon 2025** | $50 Innovation Award for FinVoice · Hosted by University of Derby · Team: TechTitans |
+| 🎤 | **National Workshop Speaker — MoSPI, Bharat Mandapam, New Delhi** | Presented at "Using Alternate Data Sources & Frontier Technologies for Policy Making" · Organised by GolStats MoSPI with NITI Aayog, World Bank Group & RBI |
 
 ---
 
@@ -55,7 +65,7 @@
 ## 🏗️ Featured Projects
 
 ### 🔐 [SWACHH](https://github.com/ArnavvDeora) — Secure Data Wiping System
-> *HackSecureX International Hackathon 2026 | Team Swachh*
+> *HackSecureX International Hackathon 2026 | Team Tech Titans · 1st Runner Up 🥈*
 
 Cross-platform secure data erasure tool for trustworthy IT asset recycling. Generates cryptographically signed RSA wipe certificates (PDF + JSON). Targets India's 1.75M tonne e-waste problem.
 
@@ -64,7 +74,7 @@ Cross-platform secure data erasure tool for trustworthy IT asset recycling. Gene
 ---
 
 ### 🤖 [GovINTEL.AI](https://github.com/ArnavvDeora/Govintel.ai-National-industrial-classification-) — Smart NIC Code Finder
-> *AI-powered Government Classification Tool*
+> *AI-powered Government Classification Tool · National Finalist IIT Gandhinagar*
 
 Converts business descriptions into accurate NIC codes using semantic search, NLP, and multilingual speech/text input. Supports bulk CSV processing and voice search.
 
@@ -73,7 +83,7 @@ Converts business descriptions into accurate NIC codes using semantic search, NL
 ---
 
 ### 🏦 [FinVoice](https://github.com/ArnavvDeora/FinVoice) — Voice-Activated AI Banking Assistant
-> *Multilingual AI Banking Dashboard*
+> *Cyber AI Hackathon 2025 · Innovation Award Winner 🏅*
 
 Real-time multilingual AI banking assistant (NOVA) for rural India. Voice-activated with OpenAI and Google Cloud STT.
 
